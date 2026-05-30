@@ -37,6 +37,17 @@ MNIST Handwritten Digit Dataset
 ```bash
 pip install -r requirements.txt
 
+## Screenshots
+
+### Home Page
+[Home Page](screenshots/home_page.png)
+
+### Prediction Result
+[Prediction Result](screenshots/prediction_result.png)
+
+### Multiple Upload
+[Multiple Upload](screenshots/multiple_upload.png)
+
 ## Author
 
 Mukhi Kausik  
